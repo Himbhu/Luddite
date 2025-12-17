@@ -1,0 +1,16 @@
+from pydantic import BaseModel
+from uuid import UUID
+from datetime import datetime
+
+class FileOut(BaseModel):
+    id: UUID
+    original_name: str
+    file_type: str
+    mime_type: str
+    size_bytes: int
+    status: str
+    upload_time: datetime
+
+    class Config:
+    from_attributes = True
+
